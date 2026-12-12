@@ -1,0 +1,12 @@
+{
+  "name": "moonlit-koi-theme",
+  "owner": { "name": "ZioFester90", "url": "https://github.com/ZioFester90" },
+  "description": "Moonlit Koi: a night koi pond theme for the Claude desktop app.",
+  "plugins": [
+    {
+      "name": "moonlit-koi-theme",
+      "source": "./",
+      "description": "A koi pond at night under black light for the Claude desktop app: fluorescent koi glide through dark water among glowing plants and lily pads. Click the water to drop food and they come to eat."
+    }
+  ]
+}
